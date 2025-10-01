@@ -1,0 +1,346 @@
+ [
+    {
+        "name": "Spaghetti Carbonara",
+        "time": "30 minutes",
+        "cuisine": "Italian",
+        "ingredients": [
+            "200g spaghetti",
+            "2 large eggs",
+            "100g grated Parmesan cheese",
+            "150g bacon, chopped",
+            "2 cloves garlic, minced",
+            "1/2 teaspoon black pepper",
+            "Salt to taste"
+        ],
+        "steps": [
+            "Cook spaghetti according to package instructions.",
+            "In a bowl, whisk eggs and grated Parmesan cheese.",
+            "Cook bacon in a pan until crispy, then add minced garlic.",
+            "Drain spaghetti and add it to the pan with bacon and garlic.",
+            "Remove from heat, add the egg and cheese mixture, and toss quickly to coat the spaghetti.",
+            "Season with black pepper and salt to taste.",
+            "Serve immediately."
+        ]
+    },
+    {
+        "name": "Chicken Tikka Masala",
+        "time": "1 hour",
+        "cuisine": "Indian",
+        "ingredients": [
+            "500g chicken breast, cut into pieces",
+            "200g yogurt",
+            "400g tomato puree",
+            "1 large onion, finely chopped",
+            "3 cloves garlic, minced",
+            "1 tablespoon ginger, minced",
+            "1 tablespoon garam masala",
+            "1 teaspoon turmeric",
+            "1 teaspoon cumin",
+            "1 teaspoon coriander",
+            "100ml cream",
+            "2 tablespoons oil",
+            "Salt to taste"
+        ],
+        "steps": [
+            "Marinate chicken in yogurt, garlic, ginger, and spices for 30 minutes.",
+            "Heat oil in a pan and cook the marinated chicken until browned.",
+            "Remove chicken and sauté chopped onions in the same pan.",
+            "Add tomato puree, spices, and cook until the mixture thickens.",
+            "Add the chicken back to the pan and simmer for 15 minutes.",
+            "Stir in cream and cook for another 5 minutes.",
+            "Serve with rice or naan."
+        ]
+    },
+    {
+        "name": "Chocolate Chip Cookies",
+        "time": "25 minutes",
+        "cuisine": "American",
+        "ingredients": [
+            "250g flour",
+            "200g butter, softened",
+            "150g sugar",
+            "150g brown sugar",
+            "2 large eggs",
+            "1 teaspoon vanilla extract",
+            "1 teaspoon baking soda",
+            "1/2 teaspoon salt",
+            "200g chocolate chips"
+        ],
+        "steps": [
+            "Preheat oven to 375°F (190°C).",
+            "In a bowl, cream together butter, sugar, and brown sugar.",
+            "Beat in eggs and vanilla extract.",
+            "Mix in flour, baking soda, and salt.",
+            "Fold in chocolate chips.",
+            "Drop spoonfuls of dough onto a baking sheet.",
+            "Bake for 10-12 minutes or until golden brown.",
+            "Let cool before serving."
+        ]
+    },
+    {
+        "name": "Salt And Chilli Chicken ",
+        "cuisine": "Chinese",
+        "time": "25 Minutes ",
+        "ingredients": [
+            "Chicken ",
+            "Salt ",
+            "Fresh Chilli ",
+            "Garlic ",
+            "Red & Green Pepper ",
+            "Onion "
+        ],
+        "steps": [
+            "Fry Chicken until brown ",
+            "add garlic and chilli ",
+            "Add julienne peppers & onions ",
+            "sprinkle salt to taste "
+        ]
+    },
+    {
+        "name": "Funghi Prochetta",
+        "cuisine": "italiano",
+        "time": "20 mins",
+        "ingredients": [
+            "funghi",
+            "prochetta"
+        ],
+        "steps": [
+            "1. get the ingredients",
+            "2. make the peseta"
+        ]
+    },
+        {
+            "name": "Beef Stroganoff",
+            "time": "40 minutes",
+            "cuisine": "Russian",
+            "ingredients": [
+                "500g beef strips",
+                "1 large onion, sliced",
+                "250g mushrooms, sliced",
+                "2 cloves garlic, minced",
+                "200ml beef stock",
+                "150ml sour cream",
+                "2 tablespoons flour",
+                "2 tablespoons butter",
+                "2 tablespoons oil",
+                "1 teaspoon paprika",
+                "Salt and pepper to taste",
+                "Fresh parsley for garnish"
+            ],
+            "steps": [
+                "Season beef strips with salt, pepper, and paprika.",
+                "Heat oil in a pan and sear beef until browned, then set aside.",
+                "In the same pan, melt butter and sauté onions, garlic, and mushrooms until soft.",
+                "Sprinkle flour over the mixture and stir for 1 minute.",
+                "Gradually add beef stock, stirring until the sauce thickens.",
+                "Return beef to the pan and simmer for 10 minutes.",
+                "Stir in sour cream and cook for another 2 minutes.",
+                "Garnish with fresh parsley and serve with rice or noodles."
+            ]
+        },
+        {
+            "name": "Vegetable Stir-Fry",
+            "time": "20 minutes",
+            "cuisine": "Chinese",
+            "ingredients": [
+                "1 red bell pepper, sliced",
+                "1 green bell pepper, sliced",
+                "1 carrot, julienned",
+                "100g broccoli florets",
+                "100g snap peas",
+                "2 cloves garlic, minced",
+                "2 tablespoons soy sauce",
+                "1 tablespoon oyster sauce",
+                "1 teaspoon sesame oil",
+                "1 tablespoon vegetable oil",
+                "1 teaspoon cornstarch mixed with 2 tablespoons water"
+            ],
+            "steps": [
+                "Heat vegetable oil in a wok over high heat.",
+                "Add garlic and stir-fry for 30 seconds.",
+                "Add carrots and broccoli and stir-fry for 2 minutes.",
+                "Add bell peppers and snap peas and cook for 3 more minutes.",
+                "Pour in soy sauce, oyster sauce, and sesame oil.",
+                "Stir in cornstarch mixture and cook until sauce thickens.",
+                "Serve hot with rice or noodles."
+            ]
+        },
+        {
+            "name": "Chicken Fajitas",
+            "time": "30 minutes",
+            "cuisine": "Mexican",
+            "ingredients": [
+                "500g chicken breast, sliced",
+                "1 red bell pepper, sliced",
+                "1 green bell pepper, sliced",
+                "1 onion, sliced",
+                "2 tablespoons olive oil",
+                "1 teaspoon paprika",
+                "1 teaspoon cumin",
+                "1/2 teaspoon chili powder",
+                "Salt and pepper to taste",
+                "Tortillas to serve"
+            ],
+            "steps": [
+                "Heat olive oil in a skillet over medium heat.",
+                "Season chicken with paprika, cumin, chili powder, salt, and pepper.",
+                "Cook chicken until golden brown and cooked through, then set aside.",
+                "In the same skillet, sauté onions and peppers until soft.",
+                "Return chicken to the skillet and stir well.",
+                "Serve hot with warm tortillas."
+            ]
+        },
+        {
+            "name": "Greek Salad",
+            "time": "15 minutes",
+            "cuisine": "Greek",
+            "ingredients": [
+                "2 cucumbers, chopped",
+                "3 tomatoes, chopped",
+                "1 red onion, sliced",
+                "150g feta cheese, cubed",
+                "100g black olives",
+                "3 tablespoons olive oil",
+                "1 tablespoon red wine vinegar",
+                "1 teaspoon dried oregano",
+                "Salt and pepper to taste"
+            ],
+            "steps": [
+                "Combine cucumbers, tomatoes, onion, olives, and feta in a bowl.",
+                "Drizzle with olive oil and red wine vinegar.",
+                "Sprinkle oregano, salt, and pepper.",
+                "Toss gently and serve immediately."
+            ]
+        },
+        {
+            "name": "Shrimp Scampi",
+            "time": "25 minutes",
+            "cuisine": "Italian",
+            "ingredients": [
+                "400g spaghetti",
+                "300g shrimp, peeled and deveined",
+                "3 cloves garlic, minced",
+                "3 tablespoons butter",
+                "2 tablespoons olive oil",
+                "100ml white wine",
+                "Juice of 1 lemon",
+                "2 tablespoons fresh parsley, chopped",
+                "Salt and pepper to taste"
+            ],
+            "steps": [
+                "Cook spaghetti according to package instructions.",
+                "In a pan, heat olive oil and butter over medium heat.",
+                "Add garlic and sauté for 1 minute.",
+                "Add shrimp and cook until pink, about 3 minutes.",
+                "Pour in white wine and lemon juice, simmer for 2 minutes.",
+                "Toss with spaghetti and sprinkle parsley.",
+                "Serve immediately."
+            ]
+        },
+        {
+            "name": "French Onion Soup",
+            "time": "1 hour",
+            "cuisine": "French",
+            "ingredients": [
+                "4 large onions, thinly sliced",
+                "3 tablespoons butter",
+                "1 tablespoon olive oil",
+                "1 teaspoon sugar",
+                "1 liter beef stock",
+                "100ml white wine",
+                "Salt and pepper to taste",
+                "4 slices baguette",
+                "100g Gruyère cheese, grated"
+            ],
+            "steps": [
+                "Melt butter with olive oil in a pot over medium heat.",
+                "Add onions and sugar, cook slowly until caramelized, about 30 minutes.",
+                "Pour in white wine and cook for 2 minutes.",
+                "Add beef stock, season with salt and pepper, and simmer for 20 minutes.",
+                "Place soup in oven-safe bowls, top with baguette slices and Gruyère.",
+                "Broil until cheese is melted and golden.",
+                "Serve hot."
+            ]
+        },
+        {
+            "name": "Butter Chicken",
+            "time": "50 minutes",
+            "cuisine": "Indian",
+            "ingredients": [
+                "500g chicken breast, cubed",
+                "200g yogurt",
+                "1 onion, finely chopped",
+                "3 cloves garlic, minced",
+                "1 tablespoon ginger, minced",
+                "400g tomato puree",
+                "100ml cream",
+                "2 tablespoons butter",
+                "1 tablespoon garam masala",
+                "1 teaspoon cumin",
+                "1 teaspoon turmeric",
+                "Salt to taste"
+            ],
+            "steps": [
+                "Marinate chicken in yogurt, garlic, ginger, and spices for 30 minutes.",
+                "Heat butter in a pan and cook the chicken until browned.",
+                "Add onions and cook until soft.",
+                "Stir in tomato puree and simmer for 15 minutes.",
+                "Add cream and cook for another 5 minutes.",
+                "Serve hot with naan or rice."
+            ]
+        },
+        {
+            "name": "Fish Tacos",
+            "time": "25 minutes",
+            "cuisine": "Mexican",
+            "ingredients": [
+                "400g white fish fillets",
+                "1 teaspoon paprika",
+                "1 teaspoon cumin",
+                "1/2 teaspoon chili powder",
+                "Salt and pepper to taste",
+                "2 tablespoons olive oil",
+                "8 small tortillas",
+                "100g shredded cabbage",
+                "100ml sour cream",
+                "Juice of 1 lime"
+            ],
+            "steps": [
+                "Season fish with paprika, cumin, chili powder, salt, and pepper.",
+                "Heat olive oil in a skillet and cook fish until flaky.",
+                "Warm tortillas in a dry pan.",
+                "Mix sour cream with lime juice to make sauce.",
+                "Assemble tacos with fish, cabbage, and sauce.",
+                "Serve immediately."
+            ]
+        },
+        {
+            "name": "Pad Thai",
+            "time": "35 minutes",
+            "cuisine": "Thai",
+            "ingredients": [
+                "200g rice noodles",
+                "200g shrimp or chicken",
+                "2 eggs, beaten",
+                "100g bean sprouts",
+                "2 cloves garlic, minced",
+                "3 tablespoons fish sauce",
+                "2 tablespoons soy sauce",
+                "1 tablespoon tamarind paste",
+                "1 tablespoon brown sugar",
+                "2 tablespoons oil",
+                "50g crushed peanuts",
+                "2 spring onions, chopped",
+                "Lime wedges for serving"
+            ],
+            "steps": [
+                "Soak rice noodles in warm water until softened, then drain.",
+                "Heat oil in a wok and cook garlic for 30 seconds.",
+                "Add shrimp or chicken and cook until done.",
+                "Push to the side, add eggs, and scramble.",
+                "Add noodles, fish sauce, soy sauce, tamarind, and sugar.",
+                "Toss with bean sprouts and spring onions.",
+                "Top with peanuts and serve with lime wedges."
+            ]
+        }
+ ]
